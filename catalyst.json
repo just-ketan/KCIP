@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "targets": [
+      "kcip_api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}

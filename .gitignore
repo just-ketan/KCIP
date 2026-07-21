@@ -1,0 +1,220 @@
+# ============================================================
+# KCIP - Crime Intelligence Platform
+# ============================================================
+
+# ----------------------------
+# OS Files
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------
+# Logs
+# ----------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------------
+# Environment Variables
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# Node
+# ----------------------------
+node_modules/
+.npm
+.pnpm-store/
+
+# Package manager lock files
+# (Keep only the one you actually use)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ----------------------------
+# Build Outputs
+# ----------------------------
+dist/
+build/
+coverage/
+out/
+
+# Frontend
+frontend/dist/
+frontend/.vite/
+
+# Backend
+backend/dist/
+
+# ----------------------------
+# TypeScript
+# ----------------------------
+*.tsbuildinfo
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+
+.venv/
+venv/
+ENV/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ----------------------------
+# AI / ML
+# ----------------------------
+
+# Model weights
+models/
+checkpoints/
+weights/
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Embeddings
+embeddings/
+vector_store/
+faiss_index/
+qdrant_storage/
+
+# HuggingFace cache
+.huggingface/
+.cache/huggingface/
+
+# ----------------------------
+# Uploaded Files
+# ----------------------------
+uploads/
+temp/
+tmp/
+
+# Crime data exports
+exports/
+generated_reports/
+generated/
+
+# ----------------------------
+# Database
+# ----------------------------
+*.sqlite
+*.sqlite3
+*.db
+
+mongodb_dump/
+postgres_dump/
+
+# ----------------------------
+# Docker
+# ----------------------------
+docker-compose.override.yml
+
+# Docker volumes
+docker-data/
+volumes/
+
+# ----------------------------
+# IDE
+# ----------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+.idea/
+*.iml
+
+# ----------------------------
+# Testing
+# ----------------------------
+coverage/
+.nyc_output/
+
+playwright-report/
+test-results/
+
+# ----------------------------
+# Terraform
+# ----------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# ----------------------------
+# Secrets
+# ----------------------------
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+id_rsa
+id_ed25519
+
+# Google credentials
+service-account.json
+credentials.json
+
+# AWS
+.aws/
+
+# Azure
+.azure/
+
+# ----------------------------
+# Runtime
+# ----------------------------
+*.pid
+*.seed
+*.pid.lock
+
+# ----------------------------
+# Cache
+# ----------------------------
+.cache/
+.eslintcache
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.swp
+*.swo
+*.bak
+*.orig
+
+# ----------------------------
+# Generated Documentation
+# ----------------------------
+docs/generated/
+
+# ----------------------------
+# Local configuration
+# ----------------------------
+.local/
+config.local.*

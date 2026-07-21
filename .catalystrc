@@ -1,0 +1,48 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 2,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "45842000000013024",
+      "name": "Project-Rainfall",
+      "domain": {
+        "id": "50044196318",
+        "name": "project-rainfall-60079273038.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60079273038",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "id": "45842000000013051",
+      "name": "KCIP",
+      "domain": {
+        "id": "50044196365",
+        "name": "kcip-60079273038.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60079273038",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
